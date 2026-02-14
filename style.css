@@ -1,0 +1,29 @@
+/* Grid 1 жолда 4 карточка */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* Әр карточка стилі */
+.plant-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* Батырмалар стилі */
+button {
+  padding: 5px 10px;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+/* Кіші іздеу өрістері */
+input[type="text"] {
+  padding: 5px;
+  margin-bottom: 10px;
+  width: 90%;
+}

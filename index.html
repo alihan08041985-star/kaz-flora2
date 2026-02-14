@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <title>Flora Kazakhstan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 1. Тіл таңдау -->
+  <div id="language-selector">
+    <button onclick="setLanguage('KZ')">Қазақша</button>
+    <button onclick="setLanguage('EN')">English</button>
+  </div>
+
+  <!-- 2. ИИ арқылы іздеу -->
+  <div id="ai-search">
+    <input type="text" id="ai-question" placeholder="Мысалы: Маңғыстауда қандай өсімдіктер бар?">
+    <button onclick="askAI()">Іздеу</button>
+    <p id="ai-answer"></p>
+  </div>
+
+  <!-- 3. Кәдімгі іздеу -->
+  <div id="normal-search">
+    <input type="text" id="normal-query" placeholder="Өсімдікті іздеу...">
+    <button onclick="searchPlants()">Іздеу</button>
+  </div>
+
+  <!-- 4. Карточкалар орналасатын контейнер -->
+  <div id="plant-cards" class="cards-grid"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
